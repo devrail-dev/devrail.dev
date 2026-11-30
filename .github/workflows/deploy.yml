@@ -37,10 +37,10 @@ jobs:
           node-version: '22'
 
       - name: Install PostCSS
-        run: npm install postcss postcss-cli autoprefixer
+        run: npm install postcss postcss-cli autoprefixer sass@1.93.2
 
       - name: Build
-        run: hugo --minify
+        run: PATH="$PWD/node_modules/.bin:$PATH" hugo --minify
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
