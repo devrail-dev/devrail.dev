@@ -38,7 +38,13 @@ jobs:
           node-version: '22'
 
       - name: Install PostCSS
-        run: npm install postcss postcss-cli autoprefixer sass@1.93.2
+        run: npm install postcss postcss-cli autoprefixer
+
+      - name: Install Dart Sass
+        run: |
+          curl --fail --location --retry 3 https://github.com/sass/dart-sass/releases/download/1.93.2/dart-sass-1.93.2-linux-x64.tar.gz --output "$RUNNER_TEMP/dart-sass.tar.gz"
+          tar -xzf "$RUNNER_TEMP/dart-sass.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build
-        run: PATH="$PWD/node_modules/.bin:$PATH" hugo --minify
+        run: hugo --minify
