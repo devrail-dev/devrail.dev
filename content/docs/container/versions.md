@@ -12,9 +12,56 @@ This page shows the exact tool versions shipped in each release of the
 [dev-toolchain container](/docs/container/). It is updated automatically
 when new releases are published.
 
-## Latest Release: v1.12.32
+## Latest Release: v1.12.33
 
-Released 2026-12-07.
+Released 2026-12-15.
+
+| Tool | Version |
+|---|---|
+| ansible-lint | 26.11.1 |
+| bandit | 1.9.4 |
+| bats | 1.14.0 |
+| brakeman | 8.1.1 |
+| bundler-audit | 0.9.3 |
+| cargo | 1.100.1 |
+| cargo-audit | 0.23.0 |
+| cargo-deny | 0.22.3 |
+| checkov | 3.4.15 |
+| clippy | 0.1.100 |
+| eslint | 10.17.0 |
+| git-cliff | 2.12.0 |
+| gitleaks | 8.30.0 |
+| go | 1.27.5 |
+| gofumpt | 0.12.0 |
+| golangci-lint | 2.16.0 |
+| govulncheck | 1.27.5 |
+| molecule | 3.11/dist-packages/ansible/_internal/_ssh/_ssh_agent.py:18: |
+| mypy | 2.4.1 |
+| node | 26.15.0 |
+| npm | 11.21.3 |
+| prettier | 3.10.3 |
+| pytest | 9.2.0 |
+| reek | 6.6.0 |
+| rspec | 3.13 |
+| rubocop | 1.93.0 |
+| ruff | 0.17.7 |
+| rustc | 1.100.1 |
+| rustfmt | 1.11.0-stable |
+| semgrep | 1.189.0 |
+| shellcheck | 0.9.0 |
+| shfmt | 3.15.0 |
+| srb | 0.6.13759 |
+| terraform | 1.17.3 |
+| terraform-docs | 0.25.1 |
+| tflint | 0.66.0 |
+| trivy | 0.77.0 |
+| tsc | 7.0.2 |
+| vitest | 5.1.2 |
+
+## Previous Releases
+
+<details>
+<summary><strong>v1.12.32</strong> (2026-12-07)</summary>
 
 | Tool | Version |
 |---|---|
@@ -58,7 +105,7 @@ Released 2026-12-07.
 | tsc | 7.0.2 |
 | vitest | 5.1.2 |
 
-## Previous Releases
+</details>
 
 <details>
 <summary><strong>v1.12.31</strong> (2026-11-30)</summary>
